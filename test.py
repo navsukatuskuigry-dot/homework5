@@ -1,0 +1,6 @@
+rating = int(input("Введіть рейтинг фільму (1-5): "))
+
+if rating == 5 or rating == 4:
+    print("Ок")
+else:
+    print("Погано")
